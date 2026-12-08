@@ -4,7 +4,7 @@
 
 IBAN and BIC/SWIFT validation for [Laravel Rust](https://laravel.com/rust): checksum and country-specific structure checks, electronic and print formatting, bank and branch identifiers, SEPA membership, allowed-country restrictions, validation rules and a template filter. It is the Rust counterpart of [`globalcitizen/php-iban`](https://github.com/globalcitizen/php-iban) and the Laravel IBAN validation rules. The IBAN registry comes from the [`iban_validate`](https://crates.io/crates/iban_validate) crate, which this crate wraps.
 
-> **Beta notice.** Laravel Rust (`laravel-rust` 0.1.x and 0.2.x) is pre-1.0 and its API may change. All framework code lives in the `integration` module behind the `laravel` feature, so a framework change only touches that layer. The validation core does not depend on the framework.
+> **Beta notice.** Laravel Rust (`laravel-rust` 0.1.x to 0.3.x) is pre-1.0 and its API may change. All framework code lives in the `integration` module behind the `laravel` feature, so a framework change only touches that layer. The validation core does not depend on the framework.
 
 ## Installation
 
